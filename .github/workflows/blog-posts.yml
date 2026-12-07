@@ -1,0 +1,25 @@
+name: Latest blog posts
+
+on:
+  schedule:
+    # Every day at 06:00 UTC
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    name: Update README with latest Get Practical posts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the profile repo
+        uses: actions/checkout@v7
+
+      - name: Pull the latest posts from the Get Practical feed
+        uses: gautamkrishnar/blog-post-workflow@1.9.8
+        with:
+          feed_list: "https://getpractical.co.uk/feed/"
+          max_post_count: 8
+          commit_message: "Update README with the latest Get Practical posts"
