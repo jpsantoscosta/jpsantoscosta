@@ -2,7 +2,7 @@
 
 I’m a Lead Platform Engineer at Standard Life PLC, with a strong passion for continuous learning and technology. You can explore my certifications and learning journey on my [Credly profile](https://www.credly.com/users/joao-paulo-costa/badges).
 
-In 2025, I was honoured to be recognised as a [Microsoft MVP](https://mvp.microsoft.com/en-US/MVP/profile/b8f8bfd4-4e03-400d-abfb-6d5619371f7e) for Azure.
+In 2025, I was honoured to be recognised as a [Microsoft MVP](https://mvp.microsoft.com/en-US/MVP/profile/b8f8bfd4-4e03-400d-abfb-6d5619371f7e) for Azure, and I’m pleased to have been renewed for 2026.
 
 <p align="center">
   <img
@@ -54,7 +54,7 @@ Alongside this, I actively share knowledge through blogging and community engage
 
 - 🇧🇷 Brazilian living in 🇬🇧 UK
 - 19+ years of experience in IT infrastructure  
-- Lead Application Support Manager focused on **Azure, Microsoft 365, Automation & Intune**
+- Lead Platform Engineer focused on **Azure, Microsoft 365, Automation & Intune**
 - Passionate about **documentation**, **real-world tutorials** and **helping the community**
 - Author of GetPractical.co.uk
 
