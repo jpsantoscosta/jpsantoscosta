@@ -41,10 +41,10 @@ I’ve been a Microsoft Certified Trainer (MCT) since 2021, delivering official 
 
 <p align="center">
   <img
-    width="208"
-    height="209"
-    alt="Standard MCT Badge Small"
-    src="https://github.com/user-attachments/assets/0d3e5a1a-88fa-4267-a3af-2dc338162269"
+    width="210"
+    height="210"
+    alt="Microsoft Certified Trainer (MCT)"
+    src="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/mct-logo.png"
   />
 </p>
 
