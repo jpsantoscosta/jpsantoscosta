@@ -100,7 +100,7 @@ Alongside this, I actively share knowledge through blogging and community engage
 - [Reviewing Terraform plans with the Microsoft Copilot harness in Foundry](https://getpractical.co.uk/microsoft-copilot-harness-foundry-terraform-plan-reviewer/)
 - [Azure Container Apps Sandboxes: testing the GA release](https://getpractical.co.uk/azure-container-apps-sandboxes-testing-ga-release/)
 - [Azure Logic Apps Automation – A Practical Infrastructure Lab with Agentic Remediation](https://getpractical.co.uk/azure-logic-apps-automation-infrastructure-lab/)
-- [Azure Container Apps Sandboxes: Hands-On with the New Ephemeral Compute Primitive (Preview)](https://getpractical.co.uk/azure-container-apps-sandboxes-hands-on-with-the-new-ephemeral-compute-primitive-preview/)
+- [Azure Container Apps Sandboxes: Hands-On with the New Ephemeral Compute Primitive &lpar;Preview&rpar;](https://getpractical.co.uk/azure-container-apps-sandboxes-hands-on-with-the-new-ephemeral-compute-primitive-preview/)
 - [Foundry IQ is GA. Here is what that actually means for infrastructure teams](https://getpractical.co.uk/foundry-iq-is-ga-here-is-what-that-actually-means-for-infrastructure-teams/)
 - [The Azure AI Model Router: an infrastructure architect’s field notes](https://getpractical.co.uk/the-azure-ai-model-router-an-infrastructure-architects-field-notes/)
 - [Azure Monitor Pipeline Is GA: A Practical Lab Guide](https://getpractical.co.uk/azure-monitor-pipeline-is-ga-a-practical-lab-guide/)
