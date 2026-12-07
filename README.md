@@ -17,35 +17,47 @@ I’m particularly passionate about Azure architecture, cloud infrastructure, In
 I also hold several Microsoft certifications, including Azure Solutions Architect and Enterprise Administrator.
 
 <p align="center">
-  <img
-    width="96"
-    height="96"
-    alt="Microsoft Certified: Azure Network Engineer Associate"
-    src="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/cert-azure-network-engineer-associate.png"
-  />
-  <img
-    width="96"
-    height="96"
-    alt="Microsoft 365 Certified: Enterprise Administrator Expert"
-    src="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/cert-m365-enterprise-administrator-expert.png"
-  />
-  <img
-    width="96"
-    height="96"
-    alt="Microsoft Certified: Azure Solutions Architect Expert"
-    src="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/cert-azure-solutions-architect-expert.png"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/cert-azure-network-engineer-associate-dark.png" />
+    <img
+      width="96"
+      height="96"
+      alt="Microsoft Certified: Azure Network Engineer Associate"
+      src="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/cert-azure-network-engineer-associate-light.png"
+    />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/cert-m365-enterprise-administrator-expert-dark.png" />
+    <img
+      width="96"
+      height="96"
+      alt="Microsoft 365 Certified: Enterprise Administrator Expert"
+      src="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/cert-m365-enterprise-administrator-expert-light.png"
+    />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/cert-azure-solutions-architect-expert-dark.png" />
+    <img
+      width="96"
+      height="96"
+      alt="Microsoft Certified: Azure Solutions Architect Expert"
+      src="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/cert-azure-solutions-architect-expert-light.png"
+    />
+  </picture>
 </p>
 
 I’ve been a Microsoft Certified Trainer (MCT) since 2021, delivering official Microsoft training.
 
 <p align="center">
-  <img
-    width="210"
-    height="210"
-    alt="Microsoft Certified Trainer (MCT)"
-    src="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/mct-logo.png"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/mct-logo-dark.png" />
+    <img
+      width="210"
+      height="210"
+      alt="Microsoft Certified Trainer (MCT)"
+      src="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/mct-logo-light.png"
+    />
+  </picture>
 </p>
 
 Alongside this, I actively share knowledge through blogging and community engagement.
