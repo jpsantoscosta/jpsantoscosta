@@ -6,10 +6,9 @@ In 2025, I was honoured to be recognised as a [Microsoft MVP](https://mvp.micros
 
 <p align="center">
   <img
-    width="210"
-    height="210"
-    alt="Microsoft MVP Badge"
-    src="https://github.com/user-attachments/assets/6608aaad-a7d9-445f-9ded-e744b0ad037d"
+    width="520"
+    alt="Microsoft Most Valuable Professional (MVP)"
+    src="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/mvp-logo.png"
   />
 </p>
 
@@ -97,12 +96,12 @@ Alongside this, I actively share knowledge through blogging and community engage
 
 ## ✍️ Latest posts from Get Practical
 <!-- BLOG-POST-LIST:START -->
-- [Working with content understanding using Azure AI Foundry agent](https://getpractical.co.uk/2026/03/28/working-with-content-understanding-using-azure-ai-foundry-agent/)
-- [Designing Safe Azure App Registration Secret Rotation (With Guardrails)](https://getpractical.co.uk/2026/02/27/designing-safe-azure-app-registration-secret-rotation-with-guardrails/)
-- [Why most Azure environments fail at governance](https://getpractical.co.uk/2026/01/30/why-most-azure-environments-fail-at-governance/)
-- [Building an Azure “Super-Assistant” with Azure MCP (Preview)](https://getpractical.co.uk/2025/12/19/building-an-azure-super-assistant-with-azure-mcp-preview/) 
-- [Azure Health Check – A Free Script to Audit and Visualise Cloud Hygiene](https://getpractical.co.uk/2025/11/29/azure-health-check-a-free-script-to-audit-and-visualise-cloud-hygiene/)
-- [Azure Private Link Service Direct Connect – Simplified Private Connectivity (Public Preview)](https://getpractical.co.uk/2025/10/29/azure-private-link-service-direct-connect-simplified-private-connectivity-public-preview/)
-- [Automating a Monthly Azure Update Compliance Report with Logic Apps + Azure Resource Graph](https://getpractical.co.uk/2025/09/29/automating-a-monthly-azure-update-compliance-report-with-logic-apps-azure-resource-graph/)
-- [How to Troubleshoot High Memory Pressure on an Azure VM Using Performance Diagnostics](https://getpractical.co.uk/2025/07/31/how-to-troubleshoot-high-memory-pressure-on-an-azure-vm-using-performance-diagnostics/)
+- [An MCP server for an Azure VM image pipeline in Azure DevOps, with Microsoft Entra ID instead of a PAT](https://getpractical.co.uk/mcp-server-azure-devops-image-pipeline-entra-id/)
+- [Reviewing Terraform plans with the Microsoft Copilot harness in Foundry](https://getpractical.co.uk/microsoft-copilot-harness-foundry-terraform-plan-reviewer/)
+- [Azure Container Apps Sandboxes: testing the GA release](https://getpractical.co.uk/azure-container-apps-sandboxes-testing-ga-release/)
+- [Azure Logic Apps Automation – A Practical Infrastructure Lab with Agentic Remediation](https://getpractical.co.uk/azure-logic-apps-automation-infrastructure-lab/)
+- [Azure Container Apps Sandboxes: Hands-On with the New Ephemeral Compute Primitive (Preview)](https://getpractical.co.uk/azure-container-apps-sandboxes-hands-on-with-the-new-ephemeral-compute-primitive-preview/)
+- [Foundry IQ is GA. Here is what that actually means for infrastructure teams](https://getpractical.co.uk/foundry-iq-is-ga-here-is-what-that-actually-means-for-infrastructure-teams/)
+- [The Azure AI Model Router: an infrastructure architect’s field notes](https://getpractical.co.uk/the-azure-ai-model-router-an-infrastructure-architects-field-notes/)
+- [Azure Monitor Pipeline Is GA: A Practical Lab Guide](https://getpractical.co.uk/azure-monitor-pipeline-is-ga-a-practical-lab-guide/)
 <!-- BLOG-POST-LIST:END -->
