@@ -21,19 +21,19 @@ I also hold several Microsoft certifications, including Azure Solutions Architec
     width="96"
     height="96"
     alt="Microsoft Certified: Azure Network Engineer Associate"
-    src="https://github.com/user-attachments/assets/c8d36ec9-e833-4751-9e95-29af9c1b2148"
+    src="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/cert-azure-network-engineer-associate.png"
   />
   <img
     width="96"
     height="96"
     alt="Microsoft 365 Certified: Enterprise Administrator Expert"
-    src="https://github.com/user-attachments/assets/65575e7c-cff0-4752-833b-a57cc616a004"
+    src="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/cert-m365-enterprise-administrator-expert.png"
   />
   <img
     width="96"
     height="96"
     alt="Microsoft Certified: Azure Solutions Architect Expert"
-    src="https://github.com/user-attachments/assets/05672533-0e46-40f6-a14d-761b417038dc"
+    src="https://raw.githubusercontent.com/jpsantoscosta/jpsantoscosta/main/assets/cert-azure-solutions-architect-expert.png"
   />
 </p>
 
